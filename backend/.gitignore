@@ -1,0 +1,31 @@
+# Secrets & environment
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Python & virtualenvs
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Databases & dumps
+*.db
+*.sqlite
+*.sqlite3
+*.sql.gz
+*.dump
+pgdata/
+
+# Logs & temporary files
+logs/
+*.log
+.DS_Store
+Thumbs.db
